@@ -1,6 +1,16 @@
 # Welcome to the SGM wiki!
 This is a place to share information regarding our attempt at online SGM sessions.
 
+# To Schedule a Meeting
+* Contact Karen to schedule your meeting if I have not contacted you. Others will be sharing this zoom link.  
+https://zoom.us/j/2473577055?pwd=Y1ZqOHYxSHlzUUg1Y1dmMDdpMGZ3Zz09  
+Meeting ID: 247 357 7055  
+Password: FpcSgm2020  
+
+One tap mobile: +19294362866,,2473577055#   
+
+Telephone (audio-only): +1 929 436 2866  
+
 ## Helpful Hints for the First Zoom Connection
 * Ask members to download zoom to their device in advance : here are Cindy's instructions
 > To download Zoom to your phone or tablet, you can go to the Apple app store or the Google Play store and download the free app.  On a computer, go to https://zoom.us/ and download it.   You do not need to get a paid account for anything we're doing.  Paid accounts are helpful for the host, but don't add anything for participants.
@@ -20,6 +30,7 @@ This is a place to share information regarding our attempt at online SGM session
 * Say "I'm done" when you are done talking
 
 ### Troubleshooting Zoom Connections
+* It is ok to connect early or stay late
 * If they can not hear you - suggest they turn up the volume. Try Fn F8 on a PC, Fn F12 or volume control top right on a Mac.
 * If you can not hear them - have the host check if they have connected audio. See Zoom control bar bottom left.
 * If you can not see them - do they have a camera on the device? If so, see Zoom control bar bottom left to turn on video.
