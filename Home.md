@@ -25,4 +25,5 @@ This is a place to share information regarding our attempt at online SGM session
 * If you can not see them - do they have a camera on the device? If so, see Zoom control bar bottom left to turn on video.
 * If they do not have a camera on their desktop/laptop, they can use their phone camera so you can see them and use their computer so they can see others. Make sure the computer audio is turned down so you don't get audio feedback.
 * If they can not see everyone - Zoom upper right - select "Gallery" View - icon looks like tic-tac-toe
+* If all else fails - have them try the telephone number and we can help them later
 
