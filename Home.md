@@ -11,23 +11,25 @@ One tap mobile: +19294362866,,2473577055#
 
 Telephone (audio-only): +1 929 436 2866  
 
-## Helpful Hints for the First Zoom Connection
-* Ask members to download zoom to their device in advance : here are Cindy's instructions
-> To download Zoom to your phone or tablet, you can go to the Apple app store or the Google Play store and download the free app.  On a computer, go to https://zoom.us/ and download it.   You do not need to get a paid account for anything we're doing.  Paid accounts are helpful for the host, but don't add anything for participants.
-
-* Invite them to a practice session - offered by Cindy, by yourself, or by Karen
-
 ## Helpful Hints for inviting members to an SGM Zoom Session
 * Send the Zoom meeting invitation - ask for RSVPs
 * Send the session and any other written materials a day in advance and ask participants to print them
 * Contact anyone you did not hear from to ensure they do not show up in person
 
+* Ask members to download zoom to their device in advance : here are Cindy's instructions
+> To download Zoom to your phone or tablet, you can go to the Apple app store or the Google Play store and download the free app.  On a computer, go to https://zoom.us/ and download it.   You do not need to get a paid account for anything we're doing.  Paid accounts are helpful for the host, but don't add anything for participants.
+
+* Invite them to a practice session - offered by Cindy, by yourself, or by Karen
+
 ## Helpful Hints During a SGM Zoom Session
+* Invite patience - it might take up to 1/2 an hour to get everyone to connect
 * We are lighting a virtual chalice
 * Do NOT read aloud together - ask folks to read single lines - otherwise you get audio distortion
 * Use "raise hands" Zoom feature - Zoom control panel lower right (not on host's screen)
 * State your name before talking - especially if you have participants on the phone with no visuals
 * Say "I'm done" when you are done talking
+* It will still take time to adapt to this format - especially if some members have no visuals. Be gentle with yourself, thank your group for experimenting, try a bit of humor
+* Share any lessons learned - we are all new at this
 
 ### Troubleshooting Zoom Connections
 * It is ok to connect early or stay late
