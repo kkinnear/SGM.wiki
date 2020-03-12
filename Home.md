@@ -2,3 +2,27 @@
 This is a place to share information regarding our attempt at online SGM sessions.
 
 ## Helpful Hints for the First Zoom Connection
+* Ask members to download zoom to their device in advance : here are Cindy's instructions
+> To download Zoom to your phone or tablet, you can go to the Apple app store or the Google Play store and download the free app.  On a computer, go to https://zoom.us/ and download it.   You do not need to get a paid account for anything we're doing.  Paid accounts are helpful for the host, but don't add anything for participants.
+
+* Invite them to a practice session - offered by Cindy, by yourself, or by Karen
+
+## Helpful Hints for inviting members to an SGM Zoom Session
+* Send the Zoom meeting invitation - ask for RSVPs
+* Send the session and any other written materials a day in advance and ask participants to print them
+* Contact anyone you did not hear from to ensure they do not show up in person
+
+## Helpful Hints During a SGM Zoom Session
+* We are lighting a virtual chalice
+* Do NOT read aloud together - ask folks to read single lines - otherwise you get audio distortion
+* Use "raise hands" Zoom feature - Zoom control panel lower right (not on host's screen)
+* State your name before talking - especially if you have participants on the phone with no visuals
+* Say "I'm done" when you are done talking
+
+### Troubleshooting Zoom Connections
+* If they can not hear you - suggest they turn up the volume. Try Fn F8 on a PC, Fn F12 or volume control top right on a Mac.
+* If you can not hear them - have the host check if they have connected audio. See Zoom control bar bottom left.
+* If you can not see them - do they have a camera on the device? If so, see Zoom control bar bottom left to turn on video.
+* If they do not have a camera on their desktop/laptop, they can use their phone camera so you can see them and use their computer so they can see others. Make sure the computer audio is turned down so you don't get audio feedback.
+* If they can not see everyone - Zoom upper right - select "Gallery" View - icon looks like tic-tac-toe
+
