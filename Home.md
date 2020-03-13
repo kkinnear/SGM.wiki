@@ -1,20 +1,26 @@
 # Welcome to the SGM wiki!
-This is a place to share information regarding our attempt at online SGM sessions.
+This is a place to share information regarding our online SGM sessions.
 
 # To Schedule a Meeting
-* Contact Karen to schedule your meeting if I have not contacted you. Others will be sharing this zoom link.  
+* Contact Karen to schedule your meeting if I have not contacted you. Others will be sharing this zoom link.
+VIDEO: 
 https://zoom.us/j/2473577055?pwd=Y1ZqOHYxSHlzUUg1Y1dmMDdpMGZ3Zz09  
 Meeting ID: 247 357 7055  
 Password: FpcSgm2020  
 
-One tap mobile: +19294362866,,2473577055#   
+AUDIO-ONLY:  
++1 929 436 2866
+Meeting ID: 247 357 7055  
+Password: FpcSgm2020
 
-Telephone (audio-only): +1 929 436 2866  
+One tap mobile (audio-only): +19294362866,,2473577055#     
 
 ## Helpful Hints for inviting members to an SGM Zoom Session
 * Send the Zoom meeting invitation - ask for RSVPs
 * Send the session and any other written materials a day in advance and ask participants to print them
 * Contact anyone you did not hear from to ensure they do not show up in person
+* Mail materials in advance - ask members to print them out or be able to display them while using zoom
+* During the meeting you may also want to share screen if everyone can see the screen
 
 * Ask members to download zoom to their device in advance : here are Cindy's instructions
 > To download Zoom to your phone or tablet, you can go to the Apple app store or the Google Play store and download the free app.  On a computer, go to https://zoom.us/ and download it.   You do not need to get a paid account for anything we're doing.  Paid accounts are helpful for the host, but don't add anything for participants.
@@ -23,11 +29,14 @@ Telephone (audio-only): +1 929 436 2866
 
 ## Helpful Hints During a SGM Zoom Session
 * Invite patience - it might take up to 1/2 an hour to get everyone to connect
-* We are lighting a virtual chalice
+* Try not to be backlit, so we can see your facial expressions
+* We are lighting a virtual chalice - it is a lovely touch if one of the facilitator's lights a real chalice
 * Do NOT read aloud together - ask folks to read single lines - otherwise you get audio distortion
-* Use "raise hands" Zoom feature - Zoom control panel lower right (not on host's screen)
-* State your name before talking - especially if you have participants on the phone with no visuals
+* During check-in: use "tag" approach: each person who shares picks the next person to share. It is always ok to pass.
+* Raise your hand to be called on.
+* State your name before talking - if you have participants on the phone with no visuals
 * Say "I'm done" when you are done talking
+* People generally look at the faces of other people while they are talking rather than at the screen - so they look as if they are not making eye contact.
 * It will still take time to adapt to this format - especially if some members have no visuals. Be gentle with yourself, thank your group for experimenting, try a bit of humor
 * Share any lessons learned - we are all new at this
 
@@ -38,5 +47,5 @@ Telephone (audio-only): +1 929 436 2866
 * If you can not see them - do they have a camera on the device? If so, see Zoom control bar bottom left to turn on video.
 * If they do not have a camera on their desktop/laptop, they can use their phone camera so you can see them and use their computer so they can see others. Make sure the computer audio is turned down so you don't get audio feedback.
 * If they can not see everyone - Zoom upper right - select "Gallery" View - icon looks like tic-tac-toe
-* If all else fails - have them try the telephone number and we can help them later
+* If all else fails -try the telephone number (we can help later)
 
