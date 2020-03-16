@@ -19,7 +19,6 @@ One tap mobile (audio-only): +19294362866,,2473577055#
 * Send the Zoom meeting invitation - ask for RSVPs
 * Send the session and any other written materials a day in advance and ask participants to print them
 * Contact anyone you did not hear from to ensure they do not show up in person
-* Mail materials in advance - ask members to print them out or be able to display them while using zoom
 * During the meeting you may also want to share screen if everyone can see the screen
 
 * Ask members to download zoom to their device in advance : here are Cindy's instructions
@@ -30,9 +29,10 @@ One tap mobile (audio-only): +19294362866,,2473577055#
 ## Helpful Hints During a SGM Zoom Session
 * Invite patience - it might take up to 1/2 an hour to get everyone to connect
 * Try not to be backlit, so we can see your facial expressions
-* We are lighting a virtual chalice - it is a lovely touch if one of the facilitator's lights a real chalice
+* Confidentiality - use headphones/earbuds if you have them or ensure no one else can hear the conversation
+* We could light a virtual chalice - it is a lovely touch if one of the facilitator's lights a real chalice
 * Do NOT read aloud together - ask folks to read single lines - otherwise you get audio distortion
-* During check-in: use "tag" approach: each person who shares picks the next person to share. It is always ok to pass.
+* During check-in: use "tag" approach: each person who shares picks the next person to share. It is always ok to pass. Allow a bit of extra time for check-in during this challenging time.
 * Raise your hand to be called on.
 * State your name before talking - if you have participants on the phone with no visuals
 * Say "I'm done" when you are done talking
