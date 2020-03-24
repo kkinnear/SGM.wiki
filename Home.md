@@ -7,8 +7,8 @@ VIDEO:
 > https://zoom.us/j/2473577055?pwd=Y1ZqOHYxSHlzUUg1Y1dmMDdpMGZ3Zz09   
 
 > AUDIO-ONLY:  
-> +1 929 436 2866
-> Meeting ID: 247 357 7055  
+> +1 929 436 2866  
+> Meeting ID: 247 357 7055 
 > Password: FpcSgm2020
 
 > One tap mobile: +19294362866,,2473577055#     
