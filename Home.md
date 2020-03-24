@@ -4,16 +4,14 @@ This is a place to share information regarding our online SGM sessions.
 # To Schedule a Meeting
 * Contact Karen to schedule your meeting if I have not contacted you. Others will be sharing this zoom link.
 VIDEO: 
-https://zoom.us/j/2473577055?pwd=Y1ZqOHYxSHlzUUg1Y1dmMDdpMGZ3Zz09  
-Meeting ID: 247 357 7055  
-Password: FpcSgm2020  
+https://zoom.us/j/2473577055?pwd=Y1ZqOHYxSHlzUUg1Y1dmMDdpMGZ3Zz09   
 
 AUDIO-ONLY:  
 +1 929 436 2866
 Meeting ID: 247 357 7055  
 Password: FpcSgm2020
 
-One tap mobile (audio-only): +19294362866,,2473577055#     
+One tap mobile: +19294362866,,2473577055#     
 
 ## Helpful Hints for inviting members to an SGM Zoom Session
 * Send the Zoom meeting invitation - ask for RSVPs
@@ -31,9 +29,9 @@ One tap mobile (audio-only): +19294362866,,2473577055#
 * Try not to be backlit, so we can see your facial expressions
 * Confidentiality - use headphones/earbuds if you have them or ensure no one else can hear the conversation
 * We could light a virtual chalice - it is a lovely touch if one of the facilitator's lights a real chalice
-* Do NOT read aloud together - ask folks to read single lines - otherwise you get audio distortion
+* We have been able to read aloud a chalice lighting with 10 people. With larger groups you may get audio distortion.
 * During check-in: use "tag" approach: each person who shares picks the next person to share. It is always ok to pass. Allow a bit of extra time for check-in during this challenging time.
-* Raise your hand to be called on.
+* Physically raise your hand to be called on. (some people like the "raise hand icon - but facilitator may miss seeing it)
 * State your name before talking - if you have participants on the phone with no visuals
 * Say "I'm done" when you are done talking
 * People generally look at the faces of other people while they are talking rather than at the screen - so they look as if they are not making eye contact.
@@ -48,4 +46,8 @@ One tap mobile (audio-only): +19294362866,,2473577055#
 * If they do not have a camera on their desktop/laptop, they can use their phone camera so you can see them and use their computer so they can see others. Make sure the computer audio is turned down so you don't get audio feedback.
 * If they can not see everyone - Zoom upper right - select "Gallery" View - icon looks like tic-tac-toe
 * If all else fails -try the telephone number (we can help later)
+
+### To become the host
+* If you are using Karen & Kim's zoom account above - and Karen did not join as host - you can claim host privileges. Bring up "view participants". In the lower right hand corner select "claim host". Karen's hostID is 159898.
+* As host you can mute/unmute folks if they can not figure out how to do that for themselves.
 
