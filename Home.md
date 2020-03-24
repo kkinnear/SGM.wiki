@@ -4,14 +4,14 @@ This is a place to share information regarding our online SGM sessions.
 # To Schedule a Meeting
 * Contact Karen to schedule your meeting if I have not contacted you. Others will be sharing this zoom link.
 VIDEO: 
-> https://zoom.us/j/2473577055?pwd=Y1ZqOHYxSHlzUUg1Y1dmMDdpMGZ3Zz09   
+https://zoom.us/j/2473577055?pwd=Y1ZqOHYxSHlzUUg1Y1dmMDdpMGZ3Zz09    
 
-> AUDIO-ONLY:  
-> +1 929 436 2866  
-> Meeting ID: 247 357 7055 
-> Password: FpcSgm2020
+AUDIO-ONLY:  
++1 929 436 2866  
+Meeting ID: 247 357 7055   
+Password: FpcSgm2020
 
-> One tap mobile: +19294362866,,2473577055#     
+One tap mobile: +19294362866,,2473577055#     
 
 ## Helpful Hints for inviting members to an SGM Zoom Session
 * Send the Zoom meeting invitation - ask for RSVPs
