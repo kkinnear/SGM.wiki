@@ -34,6 +34,6 @@
 * If all else fails -try the telephone number (we can help later)
 
 ### To become the host
-* If you are using Karen & Kim's zoom account above - and Karen did not join as host - you can claim host privileges. Bring up "view participants". In the lower right hand corner select "claim host". Karen's hostID is 159898.
+* If you are using Karen & Kim's zoom account above - and Karen did not join as host - you can claim host privileges. Bring up "view participants". In the lower right hand corner select "claim host". Karen will email you her hostID
 * As host you can mute/unmute folks if they can not figure out how to do that for themselves.
 
