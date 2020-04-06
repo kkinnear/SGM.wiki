@@ -1,6 +1,7 @@
 
 ## Helpful Hints for inviting members to an SGM Zoom Session
 * Send the Zoom meeting invitation - ask for RSVPs
+* Karen will email you the link information
 * Send the session and any other written materials a day in advance and ask participants to print them
 * Contact anyone you did not hear from to ensure they do not show up in person
 * During the meeting you may also want to share screen if everyone can see the screen
