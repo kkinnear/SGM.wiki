@@ -38,3 +38,7 @@
 * If you are using Karen & Kim's zoom account above - and Karen did not join as host - you can claim host privileges. Bring up "view participants". In the lower right hand corner select "claim host". Karen will email you her hostID
 * As host you can mute/unmute folks if they can not figure out how to do that for themselves.
 
+### To stop screen sharing
+* If a participant is screen sharing, if they put their cursor on the zoom screen, they should see a red "stop" button at the top which they can click.
+* As a host, you can stop a participant from screen sharing. If you put your cursor on the zoom screen, you will see at the top of the screen a green "You are viewing XX's screen" and a "View Options" next to it. Pull down the "View Options" menu - at the bottom in red is "Stop Participant's sharing".
+
