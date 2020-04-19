@@ -21,7 +21,7 @@
 * Physically raise your hand to be called on. (some people like the "raise hand icon - but facilitator may miss seeing it)
 * State your name before talking - if you have participants on the phone with no visuals
 * Say "I'm done" when you are done talking
-* People generally look at the faces of other people while they are talking rather than at the screen - so they look as if they are not making eye contact.
+* People generally look at the faces of other people while they are talking rather than at the camera - so they look as if they are not making eye contact.
 * It will still take time to adapt to this format - especially if some members have no visuals. Be gentle with yourself, thank your group for experimenting, try a bit of humor
 * Share any lessons learned - we are all new at this
 
